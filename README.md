@@ -1,3 +1,3 @@
-Ось изменений: то, через какие классы чаще всего происходят изменения.
+# GoF / SOLID / GRASP
 
-
+![certificate.png](assets/certificate.png)
