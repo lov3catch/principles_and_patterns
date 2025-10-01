@@ -1,0 +1,13 @@
+{
+    "require-dev": {
+        "nunomaduro/phpinsights": "^2.11"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+  "require": {
+    "ext-soap": "*"
+  }
+}
